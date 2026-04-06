@@ -1,0 +1,16 @@
+=== SOURCE 1: Information Technology Act, 2000 (Key Sections) ===
+Section 66C: Identity theft – imprisonment up to 3 years and fine up to ₹1 lakh.
+Section 66D: Cheating by impersonation using computer resource – imprisonment up to 3 years and fine up to ₹1 lakh.
+Section 66E: Violation of privacy (capturing/publishing private images) – imprisonment up to 3 years or fine up to ₹2 lakh.
+Section 67: Publishing obscene material – first conviction: imprisonment up to 3 years and fine up to ₹5 lakh.
+
+=== SOURCE 2: Reporting Cyber Crime in India ===
+Victims can lodge complaints at:
+- Cyber Crime Cells in major cities
+- Local police station (mandatory to register FIR under IT Act)
+- National Cyber Crime Reporting Portal: https://cybercrime.gov.in (for online fraud, harassment, child pornography)
+
+Helpline: 1930 (National Cyber Crime Helpline)
+
+=== SOURCE 3: Adjudication of Cyber Disputes ===
+Under Section 46 of IT Act, Adjudicating Officers (usually District/Additional District Magistrates) have powers to adjudicate claims for compensation up to ₹1 crore for contraventions of the Act. Appeals go to the Cyber Appellate Tribunal and then to High Court.

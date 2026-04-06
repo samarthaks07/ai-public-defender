@@ -1,0 +1,53 @@
+=== SOURCE 1: WageIndicator - Unemployment Benefits in India ===
+URL: https://wageindicator.org
+
+Unemployment Allowance is provided to workers losing their jobs under no fault of their own (on account of closure of factories, retrenchment or permanent invalidity of at least 40% arising out of non-employment injury). Unemployment allowance is the 50% of an insured worker's daily average earnings. It is paid up to one year to the workers who have paid contributions for at least 3 years. During this time, free medical care is also provided to beneficiaries and their dependents.
+
+=== SOURCE 2: Labour Law Advisor - Unemployment Allowance through ESI Act ===
+URL: https://labourlawadvisor.in/blog/unemployment-allowance-esi-act/
+
+Rajiv Gandhi Shramik Kalyan Yojna (RGSKY) provides an unemployment allowance for employees under the ESI scheme who are rendered unemployed involuntarily due to deduction/closure of the factory etc. The scheme came into effect on 1st April 2005.
+
+Eligibility to Receive Unemployment Allowance:
+- You must be unemployed after April 2005
+- You must wait a minimum of one month after the loss of your job to avail this scheme
+- Your previous company has been covered under the ESI Act, and you must have paid at least 2 years' worth of ESI contribution
+- You must file the UA claim within 12 months of unemployment
+- The UA is available for a maximum of 24 months in an employee's lifetime, up until the age of 60
+- You cannot avail any other cash benefits (apart from medical)
+- Once you start a new job, your UA will terminate, unless you lose your job again
+
+Benefits of RGSKY:
+- Unemployment Allowance: Calculated on the average of your last 4 ESI contributions. For the first 12 months, UA is 50% of the UA wages, while for the last 12 months, it is 25%.
+- Medical Care: Individual receives all the medical benefits of the ESI Act during the UA period.
+- Vocational Training: If a person opts for vocational training from a government institute during UA period, they receive a 100% subsidy.
+
+Reasons for Disqualification:
+- You lose your job due to a strike
+- You opt for voluntary retirement
+- If you are 60 or older
+- You opt for premature retirement
+- You lose your job due to a dispute or a conviction
+- If you get a new job
+
+=== SOURCE 3: Ditto - Unemployment Insurance in India ===
+URL: https://joinditto.in/articles/term-insurance/unemployment-insurance/
+
+Unemployment insurance in India is a government-backed system that provides temporary financial support to organized sector workers who lose their jobs involuntarily. It operates primarily through schemes like the Atal Beemit Vyakti Kalyan Yojana (ABVKY) and Rajeev Gandhi Shramik Kalyan Yojana (RGSKY) under the Employees' State Insurance (ESI) Act, offering up to 50% of wages for a limited period to eligible employees.
+
+However, India does not have a universal, nationwide unemployment insurance that covers all workers. Most of the informal and self-employed workforce remains outside its scope. Some states provide additional support through unemployment allowances such as Berojgari Bhatta, but these benefits are generally minimal.
+
+=== SOURCE 4: PIB - Atal Beemit Vyakti Kalyan Yojana ===
+URL: https://pib.gov.in
+
+The unemployment benefit under the ABVKY has been enhanced to 50% from 25% of the average daily earning, payable up to 90 days, along with relaxation of eligibility conditions to claim the benefit for insured workers who have lost employment due to COVID-19.
+
+=== SOURCE 5: MGNREGA - Unemployment Allowance ===
+URL: https://mnregaweb4.nic.in
+
+According to Section 7(1) of MGNREGA, 2005, "If a person applying for employment under the scheme is not employed within 15 days, he shall be entitled to a daily unemployment allowance."
+
+=== SOURCE 6: Bajaj Finserv - Unemployment Schemes in India ===
+URL: https://www.bajajfinserv.in
+
+Unemployment schemes in India include benefits of ₹3,500 for unemployed youth aged 21 to 35 years, who have passed at least Class 12 and have a family income below Rs. 3 lakh per year.

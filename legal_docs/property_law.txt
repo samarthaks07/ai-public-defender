@@ -1,0 +1,13 @@
+=== SOURCE 1: Transfer of Property Act, 1882 ===
+Section 54: Sale of immovable property can be made only by a registered instrument. Delivery of possession is not enough; registration is mandatory for sale of tangible immovable property worth ₹100 or more.
+
+Section 55: Rights and liabilities of buyer and seller. Seller must disclose all material defects, produce documents, and execute a proper conveyance.
+
+=== SOURCE 2: Registration Act, 1908 ===
+Compulsory registration for: Sale deeds, gift deeds, mortgages, leases for more than 12 months. Registration must be done within 4 months of execution (extendable by another 4 months with penalty). Non-registration renders the document inadmissible as evidence for immovable property transactions.
+
+=== SOURCE 3: Supreme Court on Ownership and Title ===
+Supreme Court has repeatedly held that registration alone does not confer ownership. Valid title and possession are key. A person must prove legal title through chain of documents. Adverse possession can extinguish title after 12 years of continuous, hostile, open possession.
+
+=== SOURCE 4: Property Dispute Resolution ===
+Civil suits for possession, injunction, partition, declaration of title are filed in civil courts (Junior Division, Senior Division, or High Court depending on valuation). Limitation for recovery of possession is 12 years from date of dispossession. For declaration of title, 3 years from when right to sue accrues.

@@ -1,0 +1,29 @@
+=== SOURCE 1: Consumer Protection Act, 2019 ===
+Establishes Central Consumer Protection Authority (CCPA) to regulate unfair trade practices. Consumers have rights to:
+- Be protected against hazardous goods/services
+- Be informed about quality, quantity, potency, purity, standard and price
+- Be assured of access to a variety of goods/services at competitive prices
+- Seek redressal against unfair trade practices or restrictive trade practices
+- Consumer awareness
+
+=== SOURCE 2: Filing a Complaint Online ===
+e-Daakhil portal (https://edaakhil.nic.in) allows online filing of consumer complaints. Steps:
+1. Register on the portal
+2. Fill the complaint form with details
+3. Upload documents (invoice, warranty, correspondence)
+4. Pay fee online
+5. Track case status
+
+=== SOURCE 3: Consumer Dispute Redressal Commissions ===
+Three-tier system:
+- District Commission: Claims up to ₹1 crore
+- State Commission: Claims between ₹1 crore and ₹10 crore
+- National Commission: Claims above ₹10 crore
+
+Time limit for filing: 2 years from date of cause of action. Appeal must be filed within 30 days (extendable by 15 days).
+
+=== SOURCE 4: National Consumer Helpline ===
+Toll-free number: 1915
+SMS: 8800001915
+Website: https://consumerhelpline.gov.in
+Services: Guidance on filing complaints, information on consumer rights, mediation with companies.

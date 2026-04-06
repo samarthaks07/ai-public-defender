@@ -1,0 +1,79 @@
+=== SOURCE 1: NALSA - National Legal Services Authority ===
+URL: https://nalsa.gov.in/legal-services/
+
+Legal Services includes providing Free Legal Aid to those weaker sections of society who fall within the purview of Section 12 of the Legal Services Authority Act, 1987. It also entails creating legal awareness by spreading legal literacy through legal awareness camps, print media, digital media and organizing Lok Adalats for the amicable settlement of disputes.
+
+Who can get free legal aid? Any individual who satisfies any criteria under Section 12 is entitled to receive legal services, provided the concerned Legal Services Authority is satisfied that such person has a genuine case to prosecute or defend the matter.
+
+How to apply for free legal aid:
+1. Visit the nearest Legal Services Authority: Taluk Legal Services Committee (TLSC) in your locality, District Legal Services Authority (DLSA) at the district court, or State Legal Services Authority (SLSA) at the state level.
+2. Apply Online through the official portal: https://scourtapp.nic.in/lsams/nologin/applicationFiling.action
+3. Seek Assistance through NALSA Helpline: Dial 15100 - The Toll-free National Legal Aid Helpline.
+4. Visit a Legal Aid Clinic: Located in many villages, colleges, jails, and NGOs.
+
+=== SOURCE 2: Nyaya Bandhu (Pro Bono Legal Service) ===
+URL: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150649
+
+Nyaya Bandhu is a program under the scheme of "Designing Innovative Solutions for Holistic Access to Justice" (DISHA) being implemented by the Department of Justice. The program registers interested Pro Bono Advocates and connects them with beneficiaries entitled for free legal aid under Section 12 of the Legal Services Authorities Act, 1987.
+
+There are 9261 advocates who have volunteered and registered on the Nyaya Bandhu platform. Pro Bono Clubs have been constituted across 109 law colleges in the country.
+
+A dedicated portal on Nyaya Bandhu (https://www.probono-doj.in/) is available for citizens in 22 scheduled languages of the country. The Nyaya Bandhu Application is available on iOS/Android/UMANG Platform.
+
+Helpline Toll-free number: 14454
+
+=== SOURCE 3: Nyaya Setu on WhatsApp ===
+URL: https://www.indiatoday.in/technology/news/story/govt-launches-nyaya-setu-on-whatsapp
+
+Nyaya Setu is a digital initiative launched in August 2024 by the Government of India aimed at improving public access to legal assistance. The Government of India has launched Nyaya Setu on WhatsApp - users can directly receive legal advice via the messaging app.
+
+How to use Nyaya Setu on WhatsApp: Message the number "7217711814" on the app. The number will appear as "Tele-Law" on WhatsApp, and give you options for legal advice, legal information, and legal assistance.
+
+The Nyaya Setu chatbot is available for all WhatsApp users in India on Android, iOS, and the web.
+
+=== SOURCE 4: Tele-Law Service ===
+URL: https://timesofindia.indiatimes.com
+
+Backed by the government and accessible through Common Services Centres (CSCs), Tele-Law offers free consultations with trained legal experts, helping citizens make informed decisions without financial strain.
+
+How Tele-Law works:
+1. Visit tele-law.in or approach a nearby CSC
+2. Register your issue with basic personal and contact details
+3. Choose your preferred consultation mode (phone or video, if available)
+4. Connect with the assigned legal expert for advice
+5. Note down the guidance clearly before deciding your next formal legal steps
+
+Tele-Law is particularly useful for individuals in rural or semi-urban areas who may not have easy access to private lawyers. It is meant for basic guidance only and is not a substitute for full legal representation in complex or urgent court matters.
+
+=== SOURCE 5: India Justice Foundation (Free Legal Aid Clinic) ===
+URL: https://indiajusticefoundation.org/legal-aid-clinic-services/
+
+India Justice Foundation (IJF) is a private, non-profit legal aid clinic dedicated to providing accessible and quality legal services to those who need them most. Services offered include advocacy (representation in court), counseling services, and legal representation.
+
+Who qualifies: Legal aid services are primarily focused on assisting low-income individuals and families who cannot afford private legal representation.
+
+How to get legal help: Free legal consultations on the every second Saturday of the month. Book via WhatsApp or online form. Contact our intake team to schedule a consultation.
+
+=== SOURCE 6: Nyaaya - Access to Justice Network ===
+URL: https://nyaaya.org/access-to-justice-network/
+
+Nyaaya is an open-access, free-to-use digital resource that provides Indians with simple, actionable, reliable and accessible legal (SARAL) information to assist them in legal issues.
+
+The Access to Justice network comprises practicing lawyers, law students, community based organisations and legal aid clinics from educational institutions across the country who volunteer with Nyaaya and play an instrumental role in removing barriers to access to justice.
+
+Language challenge: Legal information is mostly available in English and written in a complex manner, making it difficult to comprehend. Nyaaya aims to provide legal information in languages citizens are familiar with and contextualised to their geographic location.
+
+=== SOURCE 7: LegitQuest Free Legal Aid Initiative ===
+URL: https://www.legitquest.com/legal-guide/top-legal-aid-platforms-in-india
+
+LegitQuest's Free Legal Aid Program provides:
+- One-on-one legal consultations
+- Assistance with basic legal documents (affidavits, notices, applications)
+- Guidance on legal rights and next steps
+- Referrals to verified pro bono lawyers or NGOs
+
+Priority is given to urgent or vulnerable cases.
+
+Other platforms include:
+- iProbono: Connects individuals and NGOs with pro bono lawyers for complex legal matters, focusing on child protection, human rights, and access to justice for the marginalized.
+- Legal Services Clinics in Law Colleges: Many government-approved law colleges run legal aid clinics providing guidance under supervision of faculty and practicing lawyers.

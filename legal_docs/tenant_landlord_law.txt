@@ -1,0 +1,87 @@
+=== SOURCE 1: PRS India - Model Tenancy Act, 2021 ===
+URL: https://prsindia.org/billtrack/the-model-tenancy-act-2021
+
+The Model Act requires the landlord and tenant to sign a written agreement which specifies the rent, period of tenancy and other related terms. Security deposit is capped at two months' rent for residential premises, and six months' rent for non-residential premises.
+
+Conditions for eviction of tenant under the Model Act include: (i) refusal to pay agreed upon rent; (ii) failure to pay rent for more than two months; (iii) occupation of part or whole of premises without written consent; and (iv) misuse of premises despite a written notice.
+
+The Model Act establishes a three-tier quasi-judicial dispute adjudication mechanism consisting of: (i) Rent Authority; (ii) Rent Court; and (iii) Rent Tribunal. No civil court will have jurisdiction over matters pertaining to provisions under the Model Act.
+
+=== SOURCE 2: TaxBuddy - Rent Control Act ===
+URL: https://www.taxbuddy.com/blog/rent-control-act
+
+The Rent Control Act in India outlines the rights and responsibilities of both tenants and landlords. It regulates rent prices, prevents unfair evictions, and ensures fairness in rental agreements. First introduced as a federal law in 1948, the Act is now embraced by the majority of states.
+
+Landlord Rights Under the Rent Control Act:
+- Ability to evict: Tenants may get evicted by landlords for legitimate reasons such as personal usage of the property. They must give appropriate notice and adhere to due process, which calls for court approval.
+- Authority to demand rent: The landlord is free to set and modify the rent as long as it conforms with the relevant state Rent Control Act. Rent increases typically range from 5% to 8% every year.
+
+Tenant Rights Under the Rent Control Act:
+- Defense against unjust eviction: It is illegal to evict tenants without a valid reason. The majority of states require a court order for landlords to start the eviction process.
+- Tenants who accept updated conditions, including higher rent, may not be evicted.
+
+When the rental period exceeds 11 months, it is vital to register the agreement. Without a proper rental agreement, neither the landlord's nor the tenant's rights and responsibilities can be upheld or safeguarded by law.
+
+=== SOURCE 3: Times Property - Home Rent Rules 2025 ===
+URL: https://timesproperty.com/article/post/tenant-rights-in-india-how-to-defend-against-eviction-blid10829
+
+Home Rent Rules 2025 mandate online registration, stronger tenant protections, standardised eviction norms and faster dispute resolution.
+
+Landlords are now legally required to obtain an order from a Rent Tribunal or court before evicting a tenant. Personal demands or abrupt notices to vacate are no longer permitted. Landlords must provide at least three months' written notice for eviction or rent hikes.
+
+Common grounds for eviction by landlords include:
+- Non-payment of rent: If the tenant fails to pay rent for a specified period as stipulated in the agreement, the landlord may initiate eviction.
+- Breach of tenancy terms: Violating the lease agreement's conditions, such as unauthorised subletting, damaging the property, or using it for prohibited purposes.
+- Illegal or unauthorised use of premises: Using the rented property for illegal business activities or for purposes other than those permitted in the rental agreement.
+- Requirement of the property for personal use: If the landlord or their close family member requires the premises for personal occupation.
+
+=== SOURCE 4: Housing.com - Rights and Responsibilities of Tenants ===
+URL: https://housing.com/news/rights-and-responsibilities-of-tenants/
+
+Legal framework for tenants in India is primarily built around several key laws:
+- The Rent Control Acts (State-specific): Each state in India has its own Rent Control Act that regulates tenancy agreements, rental rates, eviction procedures, and the rights of tenants. For instance, the Delhi Rent Control Act, 1958 governs rental agreements in Delhi, while the Tamil Nadu Rent Control Act, 1960 applies to Tamil Nadu.
+- The Model Tenancy Act, 2021: Sets a model for states to adapt in their respective legislation, outlining the process for entering into rental agreements, the determination of fair rent, and the legal process for eviction.
+- The Indian Contract Act, 1872: Any rental agreement must fulfill the basic requirements of a valid contract, such as mutual consent, lawful object, and competent parties.
+- The Consumer Protection Act, 2019: Tenants can approach consumer courts for grievances related to poor living conditions, faulty amenities, or unfair practices by landlords.
+
+Key rights of tenants in India include:
+- Right to a written rental agreement: A well-documented agreement ensures both parties are clear about the terms and conditions of the tenancy.
+- Protection from arbitrary eviction
+- Right to essential services and the right to repair
+
+=== SOURCE 5: Vakilsearch - Notice of Eviction in India ===
+URL: https://vakilsearch.com/article/eviction-notice-guide/
+
+An eviction notice is a formal notice sent by a landlord to their tenant that states that the landlord intends to terminate the rental and regain possession of the rental property.
+
+Legal Grounds for Issuing an Eviction Notice in India:
+- Failure or late payment of rent
+- Violating the rental agreement
+- Subletting without permission
+- Damaging or abusing the property
+- Landlord's need for personal use of the property
+
+Tenancy matters are primarily regulated by state laws, usually through specific Rent Control Acts such as the Maharashtra Rent Control Act, 1999, or the Tamil Nadu Buildings (Lease and Rent Control) Act, 1960. These laws govern rent fixation, eviction procedures, and the establishment of Rent Control Courts, generally overriding central laws in tenancy disputes.
+
+Central laws like the Transfer of Property Act, 1882, Indian Contract Act, 1872, and Civil Procedure Code, 1908 provide the foundational legal framework, applying mainly where no state-specific legislation exists or to fill procedural gaps.
+
+=== SOURCE 6: Supreme Court Online - Tenancy and Rent Act ===
+URL: https://supremecourtonline.in/category/tenancy-and-rent-act/
+
+A simple tenancy can be terminated by service of notice under Section 106 of Transfer of Property Act.
+
+Rent Act - Bona-fide need: A minor variation in the statement cannot defeat the right of eviction available to the landlord.
+
+Rent Act - Mesne profits: Appellate Court does have jurisdiction to put reasonable terms and conditions as would in its opinion reasonable to compensate the landlord for use and occupation of the premises during the pendency of appeal.
+
+Haryana Urban (Control of Rent and Eviction) Act, 1973 - Landlord may seek eviction if they intend to start a business and a family member is unable to join business.
+
+=== SOURCE 7: NDTV - Renting A Home: Rules Every Tenant And Landlord Must Know ===
+URL: https://www.ndtv.com
+
+Mandatory registration of rental agreements within 60 days is suggested under the Model Tenancy Act. Landlords must give notice before entering the property. Special rent courts for quick dispute resolution are also proposed under the Act.
+
+=== SOURCE 8: Corpbiz - Legal Rights of a Tenant ===
+URL: https://corpbiz.io
+
+In India, the Rent Control Act provides tenants with security of tenure, which applies until the end of the lease agreement. Additionally, the Act prevents landlords from evicting tenants without a proper reason or following due procedure. The Indian Contract Act of 1872 protects tenants against arbitrary or unfair eviction without adequate notice.
